@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 45
+names: ['Achnanthidium', 'Adlafia', 'Amphora', 'Aulacoseira', 'Brachysira', 'Caloneis', 'Cavinula', 'Chamaepinnularia', 'Cocconeis', 'Craticula', 'Cyclotella', 'Cymbopleura', 'Diadesmis', 'Diatoma', 'Encyonema', 'Encyonopsis', 'Eolimna', 'Eunotia', 'Fragilaria', 'Frustulia', 'Geissleria', 'Gomphonema', 'Hantzschia', 'Luticola', 'Mayamaea', 'Meridion', 'Navicula', 'Naviculadicta', 'Neidiopsis', 'Neidium', 'Nitzschia', 'Pinnularia', 'Planothidium', 'Psammothidium', 'Pseudostaurosira', 'Rossithidium', 'Sellaphora', 'Stauroforma', 'Stauroneis', 'Staurosira', 'Staurosirella', 'Stenopterobia', 'Stephanodiscus', 'Surirella', 'Tabellaria']
+
+roboflow:
+  workspace: diatoms-dataset
+  project: diatoms-dataset
+  version: 52
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/diatoms-dataset/diatoms-dataset/dataset/52
